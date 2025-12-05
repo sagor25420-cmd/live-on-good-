@@ -1,0 +1,8 @@
+{
+  "name": "Copy of live on",
+  "description": "Earn money by watching ads, solving quizzes, and analyzing images with Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
